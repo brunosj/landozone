@@ -1,0 +1,9 @@
+X:8
+T:Same minor shapes in C minor
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Cm
+V:1 clef=bass name=LH
+| "Dm7b5" [D,,_A,,C,F,]4 | "G7b9" [F,,B,,_D,G,]4 | "Cm7" [_B,,_E,G,C]4 | [_B,,_E,G,C]4 |]

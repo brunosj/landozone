@@ -1,0 +1,14 @@
+X:14
+T:Week 14 — Waltz pattern (G major)
+C:Jazz Piano Reawakening
+M:3/4
+L:1/4
+Q:1/4=100
+K:G
+%%score 1 2
+V:1 clef=bass name=Bass
+V:2 clef=treble name=Chord
+V:1
+"Gmaj7" G,, z z | "D7" D,, z z |
+V:2
+z [B,D] [B,D] | z [B,d] [B,d] |

@@ -1,0 +1,14 @@
+X:15
+T:Week 15 — Inner voice (Fm7 - Bb7 - Eb)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/2
+Q:1/2=56
+K:Eb
+%%score (1 2)
+V:1 clef=treble name=Top
+V:2 clef=treble name=Inner
+V:1
+"Fm7" _e2 "Bb7" _e2 | "Ebmaj7" f2 _e2 |
+V:2
+_B2 _A2 | _A2 G2 |

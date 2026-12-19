@@ -1,0 +1,14 @@
+X:3
+T:Week 3 — Guide tones (D minor ii-V-i)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Dm
+%%score (1 2)
+V:1 clef=treble name=3rd
+V:2 clef=treble name=7th
+V:1
+"Am7b5" C C "D7" B B | "Gm7" A A G G |
+V:2
+C B B A | A G G F |

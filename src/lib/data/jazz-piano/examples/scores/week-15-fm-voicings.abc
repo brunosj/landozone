@@ -1,0 +1,14 @@
+X:1501
+T:Week 15 — Fm7 to Bb7 to Ebmaj7
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Eb
+%%score 1 2
+V:1 clef=treble name=RH
+V:2 clef=bass name=Bass
+V:1
+"Fm7" [_A,C_E]4 | "Bb7" [_A,DF]4 | "Ebmaj7" [G,_B,D]4 | [G,_B,D]4 |
+V:2
+F,,,4 | _B,,,4 | _E,,4 | _E,,4 |]

@@ -1,0 +1,14 @@
+X:11
+T:Block chords under a four-note melody (C)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+%%score 1 2
+V:1 clef=treble name=RH
+V:2 clef=bass name=LH
+V:1
+"Cmaj7" [G,B,CE]4 | "Dm7" [A,CDF]4 | "G7" [F,G,B,D]4 | "Cmaj7" [E,G,B,C]4 |
+V:2
+E,4 | F,4 | D,4 | C,4 |]

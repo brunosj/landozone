@@ -1,0 +1,18 @@
+X:2001
+T:Week 20 — Intro texture, then shells (C)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+%%score 1 2
+V:1 clef=treble name=Melody
+V:2 clef=bass name=LH
+V:1
+"Cmaj7" E2 G2 | A2 G2 | E2 D2 | C4 |
+V:2
+C,,4 | G,,,4 | C,,4 | C,,4 |
+V:1
+"Cmaj7" E G A G | "Am7" E D C2 | "Dm7" D E F D | "Cmaj7" E2 C2 |
+V:2
+[E,B,D]4 | [C,G,B,]4 | [F,CE]4 | [E,B,D]4 |]

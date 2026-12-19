@@ -1,0 +1,120 @@
+/* Practice docs: smaller headings than site-wide .markdown (esp. desktop 4rem h1). */
+
+.jazz-shell .markdown :is(h1) {
+	font-size: 1.35rem;
+	line-height: 1.45;
+	margin: 0 0 1rem;
+}
+
+.jazz-shell .markdown :is(h2) {
+	font-size: 1.125rem;
+	line-height: 1.4;
+	margin: 1.25rem 0 0.65rem;
+	font-weight: 600;
+}
+
+.jazz-shell .markdown :is(h3) {
+	font-size: 1.02rem;
+	line-height: 1.4;
+	font-weight: 600;
+	margin: 1rem 0 0.5rem;
+}
+
+.jazz-shell .markdown :is(h4) {
+	font-size: 0.8rem;
+	line-height: 1.35;
+	margin: 0.85rem 0 0.35rem;
+}
+
+/* Day-by-day lesson structure (ids from rehype-slug: day-1, day-2, …) */
+.jazz-shell .week-lesson :is(h2[id^='day-']) {
+	font-size: 1.15rem;
+	line-height: 1.35;
+	margin: 2rem 0 0.75rem;
+	padding-top: 1.25rem;
+	scroll-margin-top: 8.75rem;
+	border-top: 1px solid var(--color-gray);
+	color: var(--color-primary);
+}
+
+@media (min-width: 55em) {
+	.jazz-shell .week-lesson :is(h2[id^='day-']) {
+		scroll-margin-top: 11.5rem;
+	}
+}
+
+.jazz-shell .week-lesson :is(h2#day-1) {
+	border-top: none;
+	padding-top: 0;
+	margin-top: 1.25rem;
+}
+
+.jazz-shell .week-lesson :is(h3) {
+	font-size: 0.95rem;
+	font-weight: 600;
+	margin: 1rem 0 0.4rem;
+	color: var(--color-lightgray);
+}
+
+.jazz-shell .week-lesson h3 + ul > li > strong:first-child {
+	color: var(--color-primary);
+}
+
+/* Hanging markers so wrapped lines and nested lists align under the text */
+.jazz-shell .markdown ul,
+.jazz-shell .markdown ol {
+	list-style-position: outside;
+	margin: 0 0 0.75rem;
+	padding-left: 1.25rem;
+}
+
+.jazz-shell .markdown li > ol,
+.jazz-shell .markdown li > ul {
+	margin: 0.35rem 0 0.35rem;
+	padding-left: 1.5rem;
+}
+
+.jazz-shell .markdown li > ol {
+	list-style: decimal;
+}
+
+.jazz-shell .markdown li > ul {
+	list-style: circle;
+}
+
+.jazz-shell .week-lesson li {
+	font-size: 0.95rem;
+	line-height: 1.5;
+	margin-bottom: 0.35rem;
+}
+
+.jazz-shell .week-lesson li > ol > li {
+	margin-bottom: 0.2rem;
+}
+
+/* Playable staff is rendered in #etude; hide the raw ABC source in examples */
+.jazz-shell .markdown pre:has(code.language-abc) {
+	display: none;
+}
+
+.jazz-shell .reference-heading {
+	font-size: 1.125rem;
+	line-height: 1.4;
+	margin: 2rem 0 0.5rem;
+	font-weight: 600;
+	color: var(--color-primary);
+	font-family: 'Sora Variable', sans-serif;
+}
+
+.jazz-shell .ref-section {
+	scroll-margin-top: 8.75rem;
+	margin: 0 0 1.75rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--color-gray);
+}
+
+@media (min-width: 55em) {
+	.jazz-shell .ref-section {
+		scroll-margin-top: 11rem;
+	}
+}

@@ -27,6 +27,18 @@ declare global {
 	}
 }
 
+declare module '*.md' {
+	import type { Component } from 'svelte';
+	const component: Component;
+	export const metadata: Record<string, unknown>;
+	export default component;
+}
+
+declare module '*.abc?raw' {
+	const content: string;
+	export default content;
+}
+
 declare module '@fontsource-variable/sora';
 declare module '@fontsource-variable/rubik';
 declare module '@fontsource/ibm-plex-mono';

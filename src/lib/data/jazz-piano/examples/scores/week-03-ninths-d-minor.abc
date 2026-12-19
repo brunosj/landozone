@@ -1,0 +1,14 @@
+X:301
+T:Week 3 — Ninths and a held A (D minor)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Dm
+%%score 1 2
+V:1 clef=treble name=Held A
+V:2 clef=bass name=LH
+V:1
+"Am7b5" A4 | "D9" A4 | "Gm9" A4 | G4 |
+V:2
+[A,,_E,G,C]4 | [^F,,C,E,A,]4 | [F,,_B,,D,G,A,]4 | [F,,_B,,D,G,]4 |]

@@ -9,7 +9,8 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"lint": "prettier --plugin-search-dir . --check . && eslint .",
-		"format": "prettier --plugin-search-dir . --write ."
+		"format": "prettier --plugin-search-dir . --write .",
+		"sync:jazz-piano": "rsync -a --delete --exclude /index.md ../perso/music/jazz-piano/ src/lib/data/jazz-piano/ && node scripts/rewrite-jazz-links.mjs"
 	},
 	"devDependencies": {
 		"@inlang/paraglide-js": "^2.24.1",
@@ -52,6 +53,7 @@
 		"@sveltejs/adapter-static": "^3.0.10",
 		"@sveltejs/adapter-vercel": "^6.3.4",
 		"@zerodevx/svelte-img": "^2.1.2",
+		"abcjs": "^6.7.3",
 		"lodash.throttle": "^4.1.1",
 		"mdsvex-relative-images": "^2.0.0",
 		"object-hash": "^3.0.0",

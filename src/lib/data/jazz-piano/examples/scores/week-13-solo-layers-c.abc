@@ -1,0 +1,14 @@
+X:13
+T:Week 13 — Solo layers (C major, 4 bars)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+%%score 1 2
+V:1 clef=treble name=Melody
+V:2 clef=bass name=Bass
+V:1
+"Cmaj7" c d c E | "Cmaj7" G A G E |
+V:2
+C,2 G,,2 | A,,2 E,,2 |

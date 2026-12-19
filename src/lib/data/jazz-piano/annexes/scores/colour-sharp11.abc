@@ -1,0 +1,9 @@
+X:11
+T:Major 7 beside major 7 sharp 11
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Eb
+V:1 clef=treble name=RH
+| "Ebmaj7" [_B,D,G,]4 | "Ebmaj7#11" [_B,DGA]4 | "Ebmaj7" [_B,D,G,]4 | "Ebmaj7#11" [_B,DGA]4 |]

@@ -1,0 +1,9 @@
+X:9
+T:Quartal stacks (C)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+V:1 clef=bass name=LH
+| "Dm7" [D,G,C,F]4 | "G7sus4" [G,,C,F,_B,]4 | "Cmaj7" [E,A,D,G]4 | [E,A,D,G]4 |]

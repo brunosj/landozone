@@ -1,0 +1,14 @@
+X:1202
+T:Week 12 — Reharm fragment (Bbm7 to Abmaj7)
+C:Jazz Piano Reawakening
+M:4/4
+L:1/4
+Q:1/4=100
+K:Ab
+%%score 1 2
+V:1 clef=treble name=Inner G to Ab
+V:2 clef=bass name=LH
+V:1
+"Bbm7" G4 | "Eb7sus4" G4 | "Eb7b9" F4 | "Abmaj7" A4 |
+V:2
+[_B,,,_D,F,_A,]4 | [_E,,_A,,D,]4 | [_E,,D,_G,_B,,]4 | [_A,,C,_E,G,]4 |]

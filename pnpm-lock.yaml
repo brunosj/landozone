@@ -44,6 +44,9 @@ importers:
       '@zerodevx/svelte-img':
         specifier: ^2.1.2
         version: 2.1.2(rollup@4.62.5)(svelte@5.56.10(@typescript-eslint/types@8.68.0))
+      abcjs:
+        specifier: ^6.7.3
+        version: 6.7.3
       lodash.throttle:
         specifier: ^4.1.1
         version: 4.1.1
@@ -1042,6 +1045,9 @@ packages:
   abbrev@3.0.1:
     resolution: {integrity: sha512-AO2ac6pjRB3SJmGJo+v5/aK6Omggp6fsLrs6wN9bd35ulu4cCwaAU9+7ZhXjeqHVkaHThLuzH0nZr0YpCDhygg==}
     engines: {node: ^18.17.0 || >=20.5.0}
+
+  abcjs@6.7.3:
+    resolution: {integrity: sha512-yAf6kPrhwJuH4Amy1ZynX01rH74wWXJRULPpn4KpBur5aUr+NzZP9OZCNsN6thfH83NXJS00WB2mrg9hXNesbQ==}
 
   acorn-import-attributes@1.9.5:
     resolution: {integrity: sha512-n02Vykv5uA3eHGM/Z2dQrcD56kL8TyDb2p1+0P83PClMnC/nc+anbQRhIOWnSq4Ke/KvDPrY3C9hDtC/A3eHnQ==}
@@ -2794,6 +2800,8 @@ snapshots:
       - rollup
 
   abbrev@3.0.1: {}
+
+  abcjs@6.7.3: {}
 
   acorn-import-attributes@1.9.5(acorn@8.18.0):
     dependencies:
