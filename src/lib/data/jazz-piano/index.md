@@ -8,6 +8,8 @@ A 24-week practice program in the Bill Evans tradition.
 
 **Start here:** [Baseline](/x/jazz-piano/baseline) (one session) → [Week 1](/x/jazz-piano/week/01).
 
+**Travelling with a 25-key keyboard:** [Travel practice](/x/jazz-piano/travel).
+
 **Voicing annexes:** [voicing index](/x/jazz-piano/voicings). Notation for shells, drops, and the other grips stays on those pages.
 
 ## Lessons

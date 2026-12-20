@@ -59,6 +59,8 @@ function rewrite(text, filePath) {
 	out = out.replace(/\]\(index\.md\)/g, `](${base})`);
 	out = out.replace(/\]\(\.\.\/baseline\.md\)/g, `](${base}/baseline)`);
 	out = out.replace(/\]\(baseline\.md\)/g, `](${base}/baseline)`);
+	out = out.replace(/\]\(\.\.\/travel\.md\)/g, `](${base}/travel)`);
+	out = out.replace(/\]\(travel\.md\)/g, `](${base}/travel)`);
 	out = out.replace(/\]\(\.\.\/lessons\/week-(\d{2})\.md\)/g, `](${base}/week/$1)`);
 	out = out.replace(/\]\(lessons\/week-(\d{2})\.md\)/g, `](${base}/week/$1)`);
 	const inExamplesReadme = filePath.endsWith(`${path.sep}examples${path.sep}README.md`);

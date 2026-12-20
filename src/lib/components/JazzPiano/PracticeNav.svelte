@@ -17,6 +17,7 @@
 		return m ? `week-${m[1]}` : undefined;
 	});
 	const onVoicings = $derived(page.url.pathname.startsWith(`${base}/voicings`));
+	const onTravel = $derived(page.url.pathname.startsWith(`${base}/travel`));
 
 	$effect(() => {
 		currentWeekId;
@@ -31,6 +32,13 @@
 	<a class="brand" href="{base}">Jazz reawakening</a>
 	<ul class="links" bind:this={linksEl}>
 		<li><a href="{base}/baseline">Baseline</a></li>
+		<li>
+			<a
+				href="{base}/travel"
+				class={{ active: onTravel }}
+				aria-current={onTravel ? 'page' : undefined}>Travel</a
+			>
+		</li>
 		<li>
 			<a
 				href="{base}/voicings"
